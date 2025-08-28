@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capital Credit Prediction</title>
+</head>
+<body>
+    <h1>Capital Credit Prediction</h1>
+    <h3>Made with Dockerized FastAPI + Google Cloud Runner</h3>
+    <a>Capital of 6C adalah salah satu elemen dari framework 6C yang biasa digunakan untuk menilai kemampuan finansial atau risiko seseorang/entitas dalam konteks kredit, investasi, atau pengelolaan modal.
+Capital (Modal) menggambarkan aset, kekayaan, atau sumber daya finansial yang dimiliki oleh individu atau perusahaan.
+
+Modal ini bisa berupa uang tunai, tabungan, properti, inventaris, saham, atau aset lainnya yang dapat dijadikan jaminan atau digunakan untuk mendukung kegiatan usaha.
+
+Penilaian terhadap Capital biasanya melihat kekuatan finansial, stabilitas, dan likuiditas aset, karena modal ini menjadi dasar keamanan bagi pemberi pinjaman atau investor.
+
+Dalam konteks bisnis, Capital juga bisa mencerminkan kemampuan internal untuk menanggung risiko atau berinvestasi dalam peluang baru.
+
+Dengan kata lain, Capital adalah fondasi finansial yang menunjukkan seberapa kuat seseorang atau perusahaan bisa bertahan, membayar kewajiban, dan mendukung pertumbuhan.</a>
+<br><br>
+<a>Dataset ini berasal dari data master yang menggabungkan seluruh fitur terkait 6C. Oleh karena itu, diperlukan seleksi fitur secara manual untuk memilih variabel yang relevan khususnya dalam konteks Capital, agar model fokus pada atribut yang berkaitan dengan modal, aset, dan kemampuan finansial.</a>
+<br><br>
+    <a href="https://github.com/StarkPlague/capital-of-6C_analysis-predictive/blob/main/df_10.csv" target="_blank">
+        <button>Download CSV (file test) [Github]</button>
+    </a>
+    <a href="https://github.com/StarkPlague/capital-of-6C_analysis-predictive/blob/main/capital-analysis-predictive.ipynb" target="_blank">
+        <button>Preprocessing dan Transformation [Github]</button>
+    </a>
+    <div id="result"></div>
+    <br><br>
+    <a>upload file hasil download dari gihub ke kolom dibawah ini untuk prediksi.</a>
+    <br><br>
+    <form action="/predict_csv" method="post" enctype="multipart/form-data">
+        <label for="csvFile">Upload CSV data:</label>
+        <input type="file" id="csvFile" name="csvFile" accept=".csv">
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
